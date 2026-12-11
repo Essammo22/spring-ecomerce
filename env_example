@@ -1,0 +1,15 @@
+# MySQL Container Configuration
+MYSQL_ROOT_PASSWORD = root
+MYSQL_DATABASE=ProductDB
+
+# Database Connection
+hibernate.connection.driver_class=com.mysql.cj.jdbc.Driver
+hibernate.connection.url=jdbc:mysql://db:3306/ProductDB?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval = true
+hibernate.connection.username = root
+hibernate.connection.password = root
+
+# Hibernate Configuration
+hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+hibernate.show_sql=true
+hibernate.hbm2ddl.auto=update
+hibernate.current_session_context_class=org.springframework.orm.hibernate5.SpringSessionContext
