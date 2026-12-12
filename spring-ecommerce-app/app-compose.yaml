@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    container_name: myapp
+    env_file:
+      - env_example
+    ports: 
+      - "8089:8080" 
+    networks:
+      - mynet
+networks: 
+   mynet:
+      external: true         

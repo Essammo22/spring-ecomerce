@@ -1,0 +1,19 @@
+services:
+  db:
+    image: mysql:8
+    container_name: mysql
+    env_file:
+      - env_example
+    ports:
+      - "3306:3306"
+    volumes:  
+      - mysql-vol:/var/lib/mysql
+    networks:
+      - mynet 
+volumes:
+  mysql-vol:     
+networks:
+  mynet:
+    external: true        
+
+

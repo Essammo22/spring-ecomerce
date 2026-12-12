@@ -1,6 +1,6 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
+target/*
+!target/
+!target/spring-ecommerce-app.war
 !**/src/test/**/target/
 .kotlin
 
